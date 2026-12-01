@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>itsduygu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-glow"></div>
+
+  <div class="container">
+    <!-- Üst Bar -->
+    <nav class="topbar">
+      <span class="brand">@itsduygu</span>
+
+      <div class="topbar-actions">
+        <button id="craft-egg" type="button" class="status-badge status-btn" aria-label="Code and craft">
+          <span class="dot"></span> code &amp; craft
+        </button>
+
+        <!-- (EN / TR) -->
+        <button id="lang-toggle" type="button" class="lang-btn" aria-label="Dili değiştir" title="Türkçe / English">
+          TR
+        </button>
+
+        <!-- Lamba  -->
+        <button id="theme-toggle" type="button" class="theme-btn" aria-label="Temayı değiştir" title="Işığı aç / kapat">
+          <svg class="bulb-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/>
+            <path d="M9 18h6"/>
+            <path d="M10 22h4"/>
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="hero">
+      <p class="eyebrow">HELLO, IT'S DUYGU</p>
+      <h2>Script Builder <span id="cat-runner-trigger" role="button" tabindex="0" title="🐾" style="cursor:pointer;">👩🏻‍💻</span></h2>
+      <p class="subtitle" data-i18n="hero-subtitle">
+        Building practical Python automation scripts and interactive web mini-projects.
+      </p>
+      <div class="tech-pills">
+        <span>Python</span>
+        <span>HTML/CSS/JS/JSON</span>
+        <span>Linux</span>
+      </div>
+    </header>
+
+    <!-- Proje Kartı -->
+    <main>
+      <div class="section-header">
+        <h2>Interactive Mini-Projects</h2>
+        <span class="section-note">01 — 03</span>
+      </div>
+
+     <section class="projects-grid">
+        <!-- Kart 1 -->
+        <article class="card" data-status="planned">
+          <div class="card-top">
+            <span class="card-number">01</span>
+            <span class="badge" data-i18n="badge-progress">Coming Soon</span>
+          </div>
+          <h3 data-i18n="card1-title">Coming Soon</h3>
+          <p data-i18n="card1-desc">
+            Coming Soon
+          </p>
+          <div class="card-footer">
+            <div class="tags">
+              <span>✨</span>
+              <span>✨</span>
+              <span>✨</span>
+            </div>
+            <span class="card-link" data-i18n="preview-link">Preview ↗</span>
+          </div>
+        </article>
+
+        <!-- Kart 2 -->
+        <article class="card" data-status="planned">
+          <div class="card-top">
+            <span class="card-number">02</span>
+            <span class="badge" data-i18n="badge-soon">Coming Soon</span>
+          </div>
+          <h3 data-i18n="card2-title">Coming Soon</h3>
+          <p data-i18n="card2-desc">
+           Coming Soon
+          </p>
+          <div class="card-footer">
+            <div class="tags">
+              <span>✨</span>
+              <span>✨</span>
+            </div>
+            <span class="card-link" data-i18n="preview-link">Preview ↗</span>
+          </div>
+        </article>
+
+        <!-- Kart 3 -->
+        <article class="card" data-status="soon">
+          <div class="card-top">
+            <span class="card-number">03</span>
+            <span class="badge" data-i18n="badge-soon">Coming Soon</span>
+          </div>
+          <h3 data-i18n="card3-title"> </h3>
+          <p data-i18n="card3-desc">
+            Coming Soon...
+          </p>
+          <div class="card-footer">
+            <div class="tags">
+              <span>✨</span>
+            </div>
+            <span class="card-link" data-i18n="preview-link">Preview ↗</span>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- Footer  -->
+    <footer class="footer">
+      <div class="footer-left">
+        <p id="footer-credit" class="footer-credit">
+          Crafted with simplicity by <strong>itsduygu</strong>
+        </p>
+        <span id="petibor-badge" class="petibor-badge" aria-live="polite">Petibör approved 🐾</span>
+      </div>
+      <div class="social-links">
+        <a href="https://github.com/itsduygu" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          GitHub ↗
+        </a>
+        <a href="https://instagram.com/helloitsduygu" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          Instagram ↗
+        </a>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Bildirim -->
+  <div id="toast" class="toast" data-i18n="toast-msg">Bu mini proje şu an yapım aşamasında ✨</div>
+
+
+ <script src="script.js"></script>
+
+<div id="cat-modal" class="cat-modal" aria-hidden="true">
+  <div class="cat-box">
+    <div class="cat-header">
+      <div class="cat-title-wrap">
+        <span> Kedi Oyun </span>
+        <span id="cat-score" class="cat-score">Skor: 0</span>
+      </div>
+      <button id="cat-close-btn" class="cat-close-btn" type="button" aria-label="Kapat">✕</button>
+    </div>
+
+    <div class="cat-canvas-wrap">
+      <canvas id="cat-canvas" width="420" height="240"></canvas>
+      <div id="cat-overlay" class="cat-overlay hidden">
+        <p id="cat-gameover-text">Engele takıldın!</p>
+        <button id="cat-restart-btn" class="cat-restart-btn" type="button">Tekrar Oyna</button>
+      </div>
+    </div>
+
+    <p id="cat-hint" class="cat-hint">Zıplamak için Boşluk (Space), Yukarı Ok veya dokun/tıkla</p>
+  </div>
+</div>
+</body>
+</html>
