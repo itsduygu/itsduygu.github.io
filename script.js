@@ -16,7 +16,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const translations = {
     en: {
       btnLabel: "TR",
-      "hero-subtitle": "Building practical Python automation scripts and interactive web mini-projects.",
+      "hero-subtitle": "Building practical automation scripts and web projects.",
       "badge-soon": "Coming Soon...",
       "badge-progress": "Coming Soon...",
       "card1-title": "Coming Soon...",
@@ -30,7 +30,7 @@ document.addEventListener("DOMContentLoaded", () => {
     },
     tr: {
       btnLabel: "EN",
-      "hero-subtitle": "Pratik Python otomasyon scriptleri ve interaktif mini web projeleri üretiyorum.",
+      "hero-subtitle": "Pratik otomasyon scriptleri ve mini web projeleri üretiyorum.",
       "badge-soon": "Yakında",
       "badge-progress": "Yakında",
       "card1-title": "Yakında",
